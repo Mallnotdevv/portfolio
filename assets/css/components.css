@@ -1,0 +1,50 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 1rem 2rem;
+}
+
+.navbar h1 {
+  color: #fff;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar ul li a {
+  color: #fff;
+}
+
+.navbar ul li a.active {
+  font-weight: bold;
+  border-bottom: 2px solid #007bff;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  margin-top: 2rem;
+}
